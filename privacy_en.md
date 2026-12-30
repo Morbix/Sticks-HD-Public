@@ -1,6 +1,6 @@
 # Privacy Policy — Sticks HD
 
-**Last updated: April 25, 2026**
+**Last updated: December 30, 2026**
 
 This Privacy Policy describes how Sticks HD ("the App") collects, uses, and shares information when you use the App on your iOS device.
 
@@ -8,18 +8,24 @@ This Privacy Policy describes how Sticks HD ("the App") collects, uses, and shar
 
 ## 1. Information We Collect
 
-### a) Analytics Data
-The App uses **Amplitude** (EU server zone) to collect anonymous usage analytics. This includes in-app events such as:
-- App launch
-- Game started, paused, completed, or abandoned
-- Menu navigation (play, rankings, about)
-- Sound settings toggled (music / SFX on or off)
-- In-app purchase interactions (Remove Ads button tapped, purchase completed or restored)
+### a) Usage Data
+With your permission where the law requires it, the App uses **Amplitude** (servers in the European Union) to understand how it is used. This includes:
+- App launches, visits and their duration
+- Games started, paused, completed or abandoned, and scores
+- Buttons and settings used
+- Ads viewed and in-app purchases, with their value
+- Device model, operating system, language, app version, and approximate location derived from your IP address
+- An identifier of your device (IDFV), and the date the App was first installed
 
-These events do not include your name, email address, or any personally identifiable information. Amplitude assigns an anonymous device identifier to correlate events from the same device.
+We do not send your name or email address. The date of the first install is also kept in your device's Keychain, so that a reinstall is not counted as a new install.
+
+In the European Union, Iceland, Liechtenstein, Norway, the United Kingdom and Switzerland, nothing is collected until you say yes.
+
+### Install measurement
+Outside those countries, the App uses the **Meta (Facebook) SDK** to measure installs and launches that come from our ads. It may use your advertising identifier (IDFA) only if you allow tracking in the system dialog.
 
 ### b) Advertising Data
-If you have not purchased the "Remove Ads" option, the App displays advertisements powered by **Google AdMob**. Google may collect and use the following data to serve personalized ads:
+The App displays advertisements powered by **Google AdMob**. If you purchase "Remove Ads", the only ad left is the optional video you can choose to watch to continue a game. Google may collect and use the following data to serve personalized ads:
 
 - Advertising identifiers (IDFA / IDFV)
 - IP address
@@ -45,7 +51,8 @@ The App may request permission to send local notifications (reminders to play). 
 
 | Data | Purpose |
 |---|---|
-| Analytics events (Amplitude) | Understand how players use the App and improve gameplay |
+| Usage data (Amplitude) | Understand how players use the App and improve gameplay |
+| Installs and launches (Meta) | Measure the results of our ads |
 | Advertising identifiers (AdMob) | Serve relevant ads; fund the free version of the App |
 | Game Center scores | Display global and local leaderboards |
 | Local game records | Display your personal ranking history |
@@ -63,6 +70,7 @@ The App integrates the following third-party SDKs, each governed by its own priv
 | Google AdMob | In-app advertising | https://policies.google.com/privacy |
 | Google User Messaging Platform | GDPR / consent management | https://policies.google.com/privacy |
 | Amplitude | Usage analytics (EU zone) | https://amplitude.com/privacy |
+| Meta (Facebook) SDK | Ad install measurement | https://www.facebook.com/privacy/policy/ |
 | Apple Game Center | Leaderboards | https://www.apple.com/legal/privacy/ |
 | Apple StoreKit | In-app purchases | https://www.apple.com/legal/privacy/ |
 
@@ -71,12 +79,12 @@ The App integrates the following third-party SDKs, each governed by its own priv
 ## 4. Your Choices and Rights
 
 ### Advertising
-- You can **purchase "Remove Ads"** within the App to disable all advertising entirely.
+- You can **purchase "Remove Ads"** within the App to remove all ads except the optional video that lets you continue a game.
 - On iOS, you can limit ad tracking in **Settings → Privacy & Security → Tracking**.
-- For EEA/UK/CH users, you can withdraw or change your ad consent by deleting and reinstalling the App (this resets the UMP consent state).
+- For EEA/UK/CH users, you can withdraw or change your ad consent at any time in **Options → Ad Privacy**. The button is shown wherever that choice applies.
 
-### Analytics
-Amplitude analytics are anonymous and session-based. No opt-out is currently offered in the App UI, but the data collected contains no personally identifiable information.
+### Usage data
+Anyone, in any country, can turn usage data on or off at any time in **Options → Usage Data**. Turning it off stops collection immediately. The game is the same either way.
 
 ### Game Center
 You can disable Game Center integration in **Settings → Game Center** on your device.
@@ -85,7 +93,8 @@ You can disable Game Center integration in **Settings → Game Center** on your 
 If you are in the European Economic Area, United Kingdom, or Switzerland, you have the right to:
 - Access the personal data we hold about you
 - Request correction or deletion of your data
-- Object to data processing for advertising purposes (via the in-app consent dialog)
+- Object to data processing for advertising purposes (in Options → Ad Privacy)
+- Withdraw your consent to usage data at any time, in Options
 
 To exercise these rights, contact us at the address below.
 
@@ -116,3 +125,4 @@ We may update this Privacy Policy from time to time. The "Last updated" date at 
 If you have questions about this Privacy Policy, please contact:
 
 **Henrique Morbin**
+morbin_@hotmail.com
