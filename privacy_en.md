@@ -1,6 +1,6 @@
 # Privacy Policy — Sticks HD
 
-**Last updated: December 30, 2026**
+**Last updated: December 31, 2026**
 
 This Privacy Policy describes how Sticks HD ("the App") collects, uses, and shares information when you use the App on your iOS device.
 
@@ -125,4 +125,4 @@ We may update this Privacy Policy from time to time. The "Last updated" date at 
 If you have questions about this Privacy Policy, please contact:
 
 **Henrique Morbin**
-morbin_@hotmail.com
+hgmorbin@gmail.com
